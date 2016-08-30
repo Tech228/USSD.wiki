@@ -1,10 +1,10 @@
 Voici la liste complète mais sans documentation
 
-*102#                         
+*102#  Togocel MC+                     
 *104#  Services Internet et roaming                        
 *444#  Consulter son crédit                       
-*555#                         
-*145#                         
+*555#  Afficher son numéro d'appel                      
+*145#  TMoney le service Mobile Money de Togocel                    
 *216 *...                         
 *217 *... Transférer du crédit                         
 *222 *...
