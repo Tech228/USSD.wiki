@@ -1,3 +1,16 @@
+Voici la liste complète mais sans documentation
+
+*102#                         
+*104#  Services Internet et roaming                        
+*444#  Consulter son crédit                       
+*555#                         
+*145#                         
+*216 *...                         
+*217 *... Transférer du crédit                         
+*222 *...
+
+
+
 ## Transfert de crédit
 
 *217*Ancien Code secret*nouveau code secret*nouveau code secret# 
